@@ -18,7 +18,7 @@ export { ASK_URL };
 export const LOGIN_URL = process.env.NEXT_PUBLIC_SALES_LOGIN_URL ?? "https://sales.leogix.com/";
 
 /**
- * Every demo button (Book a demo, Get started, the pricing plans, the Dock): opens the Book a demo popup on this page
+ * Every demo button (Book a demo, Get started, the pricing offer, the Dock): opens the Book a demo popup on this page
  * (components/sales/SalesContactHost.tsx catches the click). Opened in a new tab, the page opens with the popup.
  */
 export const SALES_CONTACT_URL = `${BASE_PATH}?contact=sales`;
