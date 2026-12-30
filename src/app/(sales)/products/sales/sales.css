@@ -7,7 +7,7 @@
    the hero is one screen tall and pinned, and the first bit of scrolling glides the phone up over the copy, which
    stays put and fades out, to the middle of a white screen, as the homepage's hero plays its hand-off (.hero-white,
    --lp, lib/handoff.ts), then it stays pinned over an empty run (.hero-run) and plays its story a step for every bit
-   scrolled, like Kinetic's rows. */
+   scrolled, like Kinetic's rows; pricing is the launch offer and the two calling rates, in place of three plans. */
 :root{--ink:#1A1D23;--grey:#5C6370;--mute:#9AA0AA;--amber:#FFB547;--orange:#F75831;--coral:#FF6A5B;--rose:#E8406C;--bg:#FFFBF8}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -847,13 +847,7 @@ h1 .g{background:linear-gradient(100deg,var(--amber) 0%,var(--orange) 45%,var(--
 .price h2{margin-top:18px;font-size:54px;line-height:1.04;font-weight:500;letter-spacing:-.035em}
 .price h2 span{background:linear-gradient(90deg,var(--amber),var(--orange) 45%,var(--rose));-webkit-background-clip:text;background-clip:text;color:transparent}
 .price .pp{margin:16px auto 0;font-size:17px;line-height:1.55;color:var(--grey);max-width:520px}
-.bill{display:inline-flex;align-items:center;padding:5px;margin-top:30px;background:#fff;border-radius:99px;border:1px solid rgba(26,29,35,.07);position:relative}
-.bill button{position:relative;z-index:1;height:44px;padding:0 20px;border:0;border-radius:99px;background:transparent;font:inherit;font-size:15px;font-weight:600;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:color .3s}
-.bill button[aria-pressed=true]{color:#fff}
-.bill .sv{font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:99px;background:#E7F7EE;color:#15803D}
-.bill .kn2{position:absolute;top:5px;bottom:5px;border-radius:99px;background:var(--ink);transition:left .4s cubic-bezier(.3,1.3,.5,1),width .4s cubic-bezier(.3,1.3,.5,1)}
-.bill button:focus-visible,.plan a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
-.plans{max-width:1180px;margin:48px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+.plans{max-width:1180px;margin:48px auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
 .plan{position:relative;display:flex;flex-direction:column;padding:32px 28px;border-radius:30px;background:#fff;border:1px solid rgba(26,29,35,.06);box-shadow:0 30px 70px -55px rgba(120,40,10,.5)}
 .plan.pop{background:#141218;color:#fff;border-color:transparent;box-shadow:0 40px 80px -40px rgba(247,88,49,.55);overflow:hidden}
 .plan.pop:after{content:"";position:absolute;right:-140px;top:-160px;width:420px;height:360px;background:radial-gradient(closest-side,rgba(247,88,49,.35),transparent 70%);pointer-events:none}
@@ -864,7 +858,6 @@ h1 .g{background:linear-gradient(100deg,var(--amber) 0%,var(--orange) 45%,var(--
 .plan .pr2{margin-top:22px;display:flex;align-items:baseline;gap:6px}
 .plan .pr2 b{font-size:48px;font-weight:600;letter-spacing:-.035em;line-height:1}
 .plan .pr2 small{font-size:14px;color:var(--mute);font-weight:600}.plan.pop .pr2 small{color:rgba(255,255,255,.5)}
-.plan .yr{margin-top:6px;font-size:13px;color:var(--mute);min-height:18px}.plan.pop .yr{color:rgba(255,255,255,.5)}
 .plan .cta2{margin-top:24px;display:flex;align-items:center;justify-content:center;height:52px;border-radius:99px;font-size:15.5px;font-weight:700;text-decoration:none;color:var(--ink);background:#F6F2EF;transition:transform .2s;position:relative;z-index:1}
 .plan .cta2:hover{transform:translateY(-2px)}
 .plan.pop .cta2{background:linear-gradient(135deg,var(--amber),var(--orange) 55%,var(--rose));color:#fff;box-shadow:0 14px 30px -12px rgba(247,88,49,.7)}
@@ -873,13 +866,32 @@ h1 .g{background:linear-gradient(100deg,var(--amber) 0%,var(--orange) 45%,var(--
 .plan li{display:flex;gap:10px;font-size:14.5px;line-height:1.45}
 .plan li:before{content:"";flex-shrink:0;width:18px;height:18px;margin-top:1px;border-radius:50%;background:#FFF1EC url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F75831' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12 4 4 8-9'/%3E%3C/svg%3E") center/11px no-repeat}
 .plan.pop li:before{background-color:rgba(247,88,49,.18)}
-.plan li.hd2{font-weight:700;font-size:13px;color:var(--mute)}.plan li.hd2:before{display:none}.plan.pop li.hd2{color:rgba(255,255,255,.5)}
-.credits{max-width:1180px;margin:16px auto 0;display:flex;align-items:center;gap:14px;padding:18px 22px;border-radius:22px;background:#fff;border:1px solid rgba(26,29,35,.06);font-size:14.5px;color:var(--grey)}
-.credits .ic{width:38px;height:38px;border-radius:12px;background:#FFF1EC;color:var(--orange);display:grid;place-items:center;flex-shrink:0}
-.credits b{color:var(--ink)}
-.price .smp{text-align:center;margin-top:14px;font-size:12.5px;color:var(--mute)}
-@media (max-width:980px){.plans{grid-template-columns:1fr;max-width:520px}.credits{max-width:520px}}
-@media (max-width:760px){.price{padding:90px 12px 30px}.price h2{font-size:34px}.price .pp{font-size:16px}.plan{padding:26px 22px;border-radius:24px}.plan .pr2 b{font-size:42px}.credits{align-items:flex-start;font-size:13.5px}}
+/* the launch offer: across both columns, the price on the left and what is free on the right */
+.plan.offer{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;padding:44px}
+.plan.offer>div{position:relative;z-index:1}
+.plan.offer .bd{display:inline-block}
+.plan.offer .pr2 b{font-size:72px}
+.plan.offer .pr2 small{font-size:18px;color:rgba(255,255,255,.75)}
+.plan.offer .ds{margin-top:14px;min-height:0;color:rgba(255,255,255,.7)}
+.plan.offer .cta2{width:max-content;padding:0 28px}
+.plan.offer ul{margin-top:0;padding:0 0 0 48px;border-top:0;border-left:1px solid rgba(255,255,255,.1);gap:18px}
+.plan.offer li{font-size:17px}
+.plan .off{font-size:12px;font-weight:700;padding:5px 11px;border-radius:99px;background:#E7F7EE;color:#15803D}
+.plan .pr2 s{margin-left:6px;font-size:20px;font-weight:600;color:var(--grey)}
+.price .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+/* what every call includes, AI or manual */
+.after{max-width:1180px;margin:16px auto 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 32px;align-items:center;padding:28px;border-radius:30px;background:#fff;border:1px solid rgba(26,29,35,.06)}
+.after h3{font-size:20px;font-weight:700;line-height:1.25}
+.after p{margin-top:6px;font-size:14.5px;line-height:1.5;color:var(--grey)}
+.after ul{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.after li{padding:16px 18px;border-radius:18px;background:#FFF6F0;font-size:14px;color:var(--grey)}
+.after b{color:var(--ink)}.after li b{display:block;font-size:16px}
+.after .fr{grid-column:1/-1;margin:0;padding-top:20px;border-top:1px solid #F1EEEB}
+.price .smp{text-align:center;margin-top:14px;font-size:13.5px;line-height:1.5;color:var(--grey)}
+@media (max-width:980px){.plans{grid-template-columns:1fr;max-width:520px}.after{grid-template-columns:1fr;max-width:520px}
+  .plan.offer{grid-template-columns:1fr;gap:28px;padding:32px 28px}.plan.offer ul{padding:24px 0 0;border-left:0;border-top:1px solid rgba(255,255,255,.1);gap:14px}.plan.offer li{font-size:15.5px}}
+@media (max-width:760px){.price{padding:90px 12px 30px}.price h2{font-size:34px}.price .pp{font-size:16px}.plan{padding:26px 22px;border-radius:24px}.plan .pr2 b{font-size:42px}.plan.offer{padding:28px 22px}.plan.offer .pr2 b{font-size:60px}.plan.offer .cta2{width:100%}
+  .after{padding:24px 22px;border-radius:24px}.after ul{grid-template-columns:1fr;gap:8px}}
 @media (prefers-reduced-motion:reduce){.rise,.phone.rise,.card.rise,.fly,.phone.fly{opacity:1;transform:none;transition:none}.float,.arc .glow,.c-call .av:after,.c-lead .nw i:after,.c-call .bars i{animation:none}.c-wa .tick{transition:none}
   /* the hero's story stands still at its end (Hero.tsx), with no run to scroll through: no pops, slides or moving bars */
   .stage .card,.stage .card *,.scr,.scr *,.scr :before,.scr :after{transition:none!important;animation:none!important}
