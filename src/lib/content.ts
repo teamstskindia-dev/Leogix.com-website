@@ -70,7 +70,7 @@ export const FLOW_STOPS: Array<{
   desc: { text: string; x: number; y: number; align: "left" | "right"; tag?: "live" | "soon" };
 }> = [
   { left: "ONE", right: "CORE", logo: LOGO.mark, x: 720, y: 430, c: "var(--g1)", desc: { text: "One brain that learns from every conversation and shares it with every product.", x: 278, y: 490, align: "right" } },
-  { left: "LEOGIX", right: "SALES", logo: LOGO.sales, x: 430, y: 840, c: "var(--g2)", href: SALES_PATH, newTab: true, desc: { text: "Calls every lead, follows up and books the site visit.", x: 44, y: 900, align: "right", tag: "live" } },
+  { left: "LEOGIX", right: "SALES", logo: LOGO.sales, x: 430, y: 840, c: "var(--g2)", href: SALES_PATH, newTab: true, desc: { text: "Handles lead calls, automates follow-ups, and drives customer engagement.", x: 44, y: 900, align: "right", tag: "live" } },
   { left: "LEOGIX", right: "ASK", logo: LOGO.ask, x: 1010, y: 1240, c: "var(--g3)", href: ASK_URL, desc: { text: "Answers any question in plain, simple words.", x: 1066, y: 1300, align: "left", tag: "live" } },
   { left: "LEOGIX", right: "SUPPORT", logo: LOGO.support, x: 500, y: 1640, c: "var(--g4)", desc: { text: "Picks up when your customers need help after the sale.", x: 114, y: 1700, align: "right", tag: "soon" } },
 ];
